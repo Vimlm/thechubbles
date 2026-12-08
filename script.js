@@ -75,7 +75,7 @@ modal.addEventListener("click", (e) => {
 // Wholesale form reveal
 const openWholesale = $("[data-open-wholesale]");
 const wholesaleForm = $("#wholesale-form");
-openWholesale.addEventListener("click", () => {
+openWholesale?.addEventListener("click", () => {
   wholesaleForm.hidden = false;
   openWholesale.setAttribute("aria-expanded", "true");
   wholesaleForm.scrollIntoView({ behavior: "smooth", block: "center" });

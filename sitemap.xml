@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://thechubbles.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://thechubbles.com/bobby-the-bear/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thechubbles.com/elly-the-elephant/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thechubbles.com/chiko-the-chick/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thechubbles.com/lola-the-ladybug/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thechubbles.com/leo-the-lion/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thechubbles.com/gina-the-giraffe/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thechubbles.com/mike-the-monkey/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://thechubbles.com/tony-the-tiger/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>

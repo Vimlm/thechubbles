@@ -7,10 +7,12 @@ Static landing page (HTML + CSS + JS, no build step) for THE CHUBBLES DIY croche
 ## Structure
 
 ```
-index.html        page content (all sections)
+index.html        home page (all sections, both collections)
+<slug>/index.html one page per character (e.g. leo-the-lion/), served at /leo-the-lion/
 styles.css        styles
 script.js         menu, modal, forms (see CONFIG at the top)
 assets/img/       images (placeholders cut from the concept art)
+assets/img/kits/  per-character images used by the cards and character pages
 favicon.svg
 robots.txt, sitemap.xml
 vercel.json       cache and security headers
@@ -30,4 +32,7 @@ Import the GitHub repository in Vercel. Framework preset: **Other**. No build co
 
 ## Adding a new character
 
-Copy one `<article class="product">` block in the `#shop` section, change the image, name, text and background tone (`--tone`).
+1. Add the image to `assets/img/kits/` (use a new file name: `/assets` is cached as immutable).
+2. Copy one `<article class="product">` block in `#shop` (Starter Collection) or `#safari` (Little Safari Collection) and change image, name, text, link and `--tone`.
+3. Copy one character folder (e.g. `leo-the-lion/`), rename it to the new slug and update its texts, image and meta tags.
+4. Add the new card to the "Meet the Rest of the Family" list of the other pages and the URL to `sitemap.xml`.
