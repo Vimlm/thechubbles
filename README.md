@@ -32,7 +32,15 @@ Import the GitHub repository in Vercel. Framework preset: **Other**. No build co
 
 ## Adding a new character
 
-1. Add the image to `assets/img/kits/` (use a new file name: `/assets` is cached as immutable).
-2. Copy one `<article class="product">` block in `#shop` (Starter Collection) or `#safari` (Little Safari Collection) and change image, name, text, link and `--tone`.
-3. Copy one character folder (e.g. `leo-the-lion/`), rename it to the new slug and update its texts, image and meta tags.
-4. Add the new card to the "Meet the Rest of the Family" list of the other pages and the URL to `sitemap.xml`.
+1. Add the image to `assets/img/kits/` as `<name>-toy-hd.webp` (800×800, transparent background) plus `<name>-toy-hd.jpg` (same image on the character's tone color, used for og:image). Use a new file name when replacing an image: `/assets` is cached as immutable.
+2. Home (`index.html`):
+   - add a link to the hero lineup (`<nav class="family">`);
+   - copy one `<article class="kit">` block into `#shop` (Starter Collection) or `#safari` (Little Safari Collection) and change image, name, text, links, `data-notify` and the `--tone` color of the disc.
+3. Copy one character folder (e.g. `leo-the-lion/`), rename it to the new slug and update texts, images, meta tags and JSON-LD. The kit box picture (`.char-package`) is optional.
+4. Add the new character to the "Meet the rest of the family" list (`<nav class="relatives">`) of the other pages and its URL to `sitemap.xml`.
+
+## Design notes
+
+- Brand kit: cream `#FFF9F0`, chocolate brown `#6B3A1E`, hot pink `#FF2D8B` (buttons use `#D81B72` for contrast), sky `#36C5FF`, yellow `#FFD332`; Fredoka for headings, Atkinson Hyperlegible Next for text.
+- Characters always sit on a round disc (`.disc`) in their tone color: no cards.
+- The pink yarn strand (`.yarn` in the hero, the line in "How it works", the bow in the waitlist) is the one signature element: don't repeat it elsewhere.
